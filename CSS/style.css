@@ -1,0 +1,28 @@
+
+        h4{
+            text-align: center;
+        }
+        #wow{
+            color: green;
+        }
+        #woo{
+            color: red;
+        }
+            .hey{
+                text-decoration: underline;
+            }
+            img{
+                display: block;
+                margin: 50px auto;
+            }
+            a{
+                text-decoration: none;
+                color: black;
+                font-weight: bold;
+                
+            }
+            a:hover{
+                background-color: yellow;
+                font-size: 32px;
+                
+            }
